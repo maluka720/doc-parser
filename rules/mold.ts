@@ -1,10 +1,4 @@
 const moldFields = [
-  // {
-  //   field: "tkNumber",
-  //   label: "东江模号",
-  //   alias: ["东江模号", "模号"],
-  //   type: "string",
-  // },
   {
     field: "moldName",
     label: "模具名称",
