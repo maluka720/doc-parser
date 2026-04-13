@@ -1,0 +1,309 @@
+{
+  "requestId": "f1bec3f5967041d796c0122cea4b7c7c",
+  "filename": "模具规格说明书 (2)1741175645.pdf",
+  "fileType": 0,
+  "contentType": "application/pdf",
+  "pages": [
+    {
+      "pageIndex": 0,
+      "markdownText": "版本: A\n\n\n<table border=1 style='margin: auto; word-wrap: break-word;'><tr><td colspan=\"2\">东江模号:</td><td colspan=\"2\">TM38022</td><td rowspan=\"7\" colspan=\"2\"></td></tr><tr><td colspan=\"2\">客户标准代码:</td><td colspan=\"4\">CC00022</td></tr><tr><td colspan=\"2\">制作部门:</td><td colspan=\"4\">医疗二部</td></tr><tr><td colspan=\"2\">模具等级:</td><td colspan=\"4\">A</td></tr><tr><td colspan=\"2\">模胚等级:</td><td colspan=\"4\">A</td></tr><tr><td colspan=\"2\">IP等级:</td><td colspan=\"4\">II</td></tr><tr><td colspan=\"2\">报价模具尺寸:</td><td colspan=\"4\">500 x 500 x 400</td></tr><tr><td colspan=\"2\">制定:</td><td colspan=\"2\">陈雪丽</td><td style='text-align: center; word-wrap: break-word;'>产品尺寸:</td><td style='text-align: center; word-wrap: break-word;'>24 x 12 x 12</td></tr><tr><td colspan=\"2\">项目工程师:</td><td colspan=\"2\">王立俊</td><td style='text-align: center; word-wrap: break-word;'>产品重量:</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td colspan=\"6\">1.产品要求:</td></tr><tr><td colspan=\"2\">产品名称:</td><td colspan=\"4\">无针接头外壳</td></tr><tr><td colspan=\"2\">产品编号:</td><td colspan=\"4\">WZJT-01-02</td></tr><tr><td rowspan=\"4\">试模胶料</td><td style='text-align: center; word-wrap: break-word;'>供方:</td><td colspan=\"2\">客供</td><td style='text-align: center; word-wrap: break-word;'>牌号</td><td style='text-align: center; word-wrap: break-word;'>PC 1805</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>缩水率:</td><td colspan=\"2\">X: 1.0060</td><td style='text-align: center; word-wrap: break-word;'>Y: 1.0060</td><td style='text-align: center; word-wrap: break-word;'>Z: 1.0060</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>百分比:</td><td colspan=\"2\">0.60%</td><td style='text-align: center; word-wrap: break-word;'>0.60%</td><td style='text-align: center; word-wrap: break-word;'>0.60%</td></tr><tr><td rowspan=\"5\">TK表达:</td><td colspan=\"2\">1.0060</td><td style='text-align: center; word-wrap: break-word;'>1.0060</td><td rowspan=\"3\">1.0060</td></tr><tr><td rowspan=\"2\" colspan=\"2\">注塑周期（必填）</td><td style='text-align: center; word-wrap: break-word;'>要求:</td><td style='text-align: center; word-wrap: break-word;'>12</td><td rowspan=\"2\" colspan=\"2\">紫色半透明 Makrolon? Rx1805</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>实际:</td><td colspan=\"3\"></td></tr><tr><td rowspan=\"2\" colspan=\"2\">模具类型及型腔数:</td><td colspan=\"2\">大类: \\downarrow</td><td style='text-align: center; word-wrap: break-word;'>成型类型: \\downarrow</td><td style='text-align: center; word-wrap: break-word;'>型腔数: \\downarrow</td></tr><tr><td colspan=\"2\">单色</td><td style='text-align: center; word-wrap: break-word;'>普通单色</td><td style='text-align: center; word-wrap: break-word;'>1 X16</td></tr><tr><td colspan=\"2\">模具寿命:</td><td colspan=\"2\">200万（2年）</td><td style='text-align: center; word-wrap: break-word;'>换款:</td><td style='text-align: center; word-wrap: break-word;'>否</td></tr><tr><td rowspan=\"2\" colspan=\"2\">传图格式:</td><td colspan=\"2\">3D:</td><td colspan=\"2\">ste p</td></tr><tr><td colspan=\"2\">2D:</td><td colspan=\"2\">PDF</td></tr></table>\n\n日期：2024-08-16\n\n审批日期：2024-08-16\n\n# 模具规格书\n\n\n<table border=1 style='margin: auto; word-wrap: break-word;'><tr><td colspan=\"7\">5.模具要求:</td></tr><tr><td rowspan=\"3\">模具类型</td><td style='text-align: center; word-wrap: break-word;'>生产要求:</td><td colspan=\"2\">✓生产模</td><td colspan=\"2\">☐实验模</td><td style='text-align: center; word-wrap: break-word;'>☐复制模</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>AB板要求:</td><td colspan=\"2\">☐A板原身</td><td colspan=\"2\">☐B板原身</td><td style='text-align: center; word-wrap: break-word;'>✓AB板不原身</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>互换性要求:</td><td colspan=\"2\">✓胶位零件互换</td><td colspan=\"2\">其它:</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td rowspan=\"3\">模胚</td><td style='text-align: center; word-wrap: break-word;'>模胚尺寸单位:</td><td colspan=\"2\">公制</td><td colspan=\"2\">哥林柱规格:</td><td style='text-align: center; word-wrap: break-word;'>不指定品牌</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>模胚品牌:</td><td colspan=\"2\">LKMEQV</td><td colspan=\"2\">螺蚊规格:</td><td style='text-align: center; word-wrap: break-word;'>公制</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>配件规格:</td><td colspan=\"2\">HASCOEQV</td><td colspan=\"2\">吊令规格:</td><td style='text-align: center; word-wrap: break-word;'>公制</td></tr><tr><td rowspan=\"7\">模胚材料</td><td style='text-align: center; word-wrap: break-word;'>材料: \\downarrow</td><td colspan=\"2\">品牌: \\downarrow</td><td colspan=\"2\">硬度: \\downarrow</td><td style='text-align: center; word-wrap: break-word;'>其它: \\downarrow</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>A板:</td><td colspan=\"2\">4Cr13H</td><td colspan=\"2\">预硬HRC30-35</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>B板:</td><td colspan=\"2\">4Cr13H</td><td colspan=\"2\">预硬HRC30-35</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>热流道框板:</td><td colspan=\"2\">4Cr13H</td><td colspan=\"2\">预硬HRC30-35</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>水口板:</td><td colspan=\"2\">4Cr13H</td><td colspan=\"2\">预硬HRC30-35</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>顶针板:</td><td colspan=\"2\">4Cr13H</td><td colspan=\"2\">预硬HRC30-35</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>顶针托板:</td><td colspan=\"2\">4Cr13H</td><td colspan=\"2\">预硬HRC30-35</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td rowspan=\"9\">成型材料</td><td style='text-align: center; word-wrap: break-word;'>材料: \\downarrow</td><td colspan=\"2\">品牌: \\downarrow</td><td colspan=\"2\">硬度: \\downarrow</td><td style='text-align: center; word-wrap: break-word;'>热处理: \\downarrow</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>上模肉:</td><td colspan=\"2\">S TAVAX ESR</td><td style='text-align: center; word-wrap: break-word;'>ASSAB</td><td style='text-align: center; word-wrap: break-word;'>HRC50-52</td><td style='text-align: center; word-wrap: break-word;'>淬火</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>下模肉:</td><td colspan=\"2\">S TAVAX ESR</td><td style='text-align: center; word-wrap: break-word;'>ASSAB</td><td style='text-align: center; word-wrap: break-word;'>HRC48-50</td><td style='text-align: center; word-wrap: break-word;'>淬火</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>行位:</td><td colspan=\"2\">1.2083ESR</td><td style='text-align: center; word-wrap: break-word;'>进口</td><td style='text-align: center; word-wrap: break-word;'>HRC52-54</td><td style='text-align: center; word-wrap: break-word;'>淬火</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>成型镶件:</td><td colspan=\"2\"></td><td colspan=\"2\"></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>斜顶:</td><td colspan=\"2\"></td><td colspan=\"2\"></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>其它:</td><td colspan=\"2\"></td><td colspan=\"2\"></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>铍铜:</td><td colspan=\"2\"></td><td colspan=\"2\"></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>合金铜:</td><td colspan=\"2\"></td><td colspan=\"2\"></td><td style='text-align: center; word-wrap: break-word;'></td></tr></table>",
+      "markdownFilePath": "D:\\mycode\\doc-parser\\ocr-server\\storage\\f1bec3f5967041d796c0122cea4b7c7c\\page-001\\content.md",
+      "markdownFileUrl": "/static/f1bec3f5967041d796c0122cea4b7c7c/page-001/content.md",
+      "markdownImages": [
+        {
+          "name": "imgs/img_in_header_image_box_42_1_1569_155.jpg",
+          "sourceUrl": "https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-15//413c1204-064f-4676-b9f0-d3b756dbd696/markdown_0/imgs/img_in_header_image_box_42_1_1569_155.jpg?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2026-04-13T09%3A48%3A47Z%2F-1%2F%2Fd609667a989230c4b1785c7895c65e05faa631693260111284f309fe13fea4a1",
+          "localPath": "D:\\mycode\\doc-parser\\ocr-server\\storage\\f1bec3f5967041d796c0122cea4b7c7c\\page-001\\markdown-images\\imgs\\img_in_header_image_box_42_1_1569_155.jpg",
+          "publicUrl": "/static/f1bec3f5967041d796c0122cea4b7c7c/page-001/markdown-images/imgs/img_in_header_image_box_42_1_1569_155.jpg",
+          "downloadError": null
+        },
+        {
+          "name": "imgs/img_in_image_box_886_308_1527_813.jpg",
+          "sourceUrl": "https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-15//413c1204-064f-4676-b9f0-d3b756dbd696/markdown_0/imgs/img_in_image_box_886_308_1527_813.jpg?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2026-04-13T09%3A48%3A48Z%2F-1%2F%2Ff6b3a6bd4d1376c160d9e9ee6749d5b8daea7cff201ac16a421e04f4db094d65",
+          "localPath": "D:\\mycode\\doc-parser\\ocr-server\\storage\\f1bec3f5967041d796c0122cea4b7c7c\\page-001\\markdown-images\\imgs\\img_in_image_box_886_308_1527_813.jpg",
+          "publicUrl": "/static/f1bec3f5967041d796c0122cea4b7c7c/page-001/markdown-images/imgs/img_in_image_box_886_308_1527_813.jpg",
+          "downloadError": null
+        }
+      ],
+      "outputImages": [
+        {
+          "name": "layout_det_res",
+          "sourceUrl": "https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-15//413c1204-064f-4676-b9f0-d3b756dbd696/layout_det_res_0.jpg?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2026-04-13T09%3A48%3A49Z%2F-1%2F%2F4589ce1a7c2b282436a9ea78bd731febf7f7ac8859800706167552e2160e4a4a",
+          "localPath": "D:\\mycode\\doc-parser\\ocr-server\\storage\\f1bec3f5967041d796c0122cea4b7c7c\\page-001\\output-images\\layout_det_res.jpg",
+          "publicUrl": "/static/f1bec3f5967041d796c0122cea4b7c7c/page-001/output-images/layout_det_res.jpg",
+          "downloadError": null
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "provider": "paddleocr",
+    "elapsedMs": 26013,
+    "pageCount": 1,
+    "persistedAssets": true,
+    "storageDir": "D:\\mycode\\doc-parser\\ocr-server\\storage\\f1bec3f5967041d796c0122cea4b7c7c"
+  },
+  "rawResult": {
+    "layoutParsingResults": [
+      {
+        "prunedResult": {
+          "page_count": 1,
+          "width": 3496,
+          "height": 2420,
+          "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_layout_detection": true,
+            "use_chart_recognition": false,
+            "use_seal_recognition": false,
+            "use_ocr_for_image_block": false,
+            "format_block_content": false,
+            "merge_layout_blocks": true,
+            "markdown_ignore_labels": [
+              "number",
+              "footnote",
+              "header",
+              "header_image",
+              "footer",
+              "footer_image",
+              "aside_text"
+            ],
+            "return_layout_polygon_points": true
+          },
+          "parsing_res_list": [
+            {
+              "block_label": "header_image",
+              "block_content": "",
+              "block_bbox": [42, 1, 1569, 155],
+              "block_id": 0,
+              "block_order": null,
+              "group_id": 0,
+              "block_polygon_points": [
+                [58.96548080444336, 13.00823974609375],
+                [1568, 1],
+                [1569.21533203125, 153.71978759765625],
+                [60.1807861328125, 165.72802734375]
+              ]
+            },
+            {
+              "block_label": "text",
+              "block_content": "版本: A",
+              "block_bbox": [2984, 9, 3328, 72],
+              "block_id": 1,
+              "block_order": 1,
+              "group_id": 1,
+              "block_polygon_points": [
+                [2984, 9],
+                [3328, 9],
+                [3328, 72],
+                [2984, 72]
+              ]
+            },
+            {
+              "block_label": "table",
+              "block_content": "<table><tr><td colspan=\"2\">东江模号:</td><td colspan=\"2\">TM38022</td><td rowspan=\"7\" colspan=\"2\"></td></tr><tr><td colspan=\"2\">客户标准代码:</td><td colspan=\"4\">CC00022</td></tr><tr><td colspan=\"2\">制作部门:</td><td colspan=\"4\">医疗二部</td></tr><tr><td colspan=\"2\">模具等级:</td><td colspan=\"4\">A</td></tr><tr><td colspan=\"2\">模胚等级:</td><td colspan=\"4\">A</td></tr><tr><td colspan=\"2\">IP等级:</td><td colspan=\"4\">II</td></tr><tr><td colspan=\"2\">报价模具尺寸:</td><td colspan=\"4\">500 x 500 x 400</td></tr><tr><td colspan=\"2\">制定:</td><td colspan=\"2\">陈雪丽</td><td>产品尺寸:</td><td>24 x 12 x 12</td></tr><tr><td colspan=\"2\">项目工程师:</td><td colspan=\"2\">王立俊</td><td>产品重量:</td><td></td></tr><tr><td colspan=\"6\">1.产品要求:</td></tr><tr><td colspan=\"2\">产品名称:</td><td colspan=\"4\">无针接头外壳</td></tr><tr><td colspan=\"2\">产品编号:</td><td colspan=\"4\">WZJT-01-02</td></tr><tr><td rowspan=\"4\">试模胶料</td><td>供方:</td><td colspan=\"2\">客供</td><td>牌号</td><td>PC 1805</td></tr><tr><td>缩水率:</td><td colspan=\"2\">X: 1.0060</td><td>Y: 1.0060</td><td>Z: 1.0060</td></tr><tr><td>百分比:</td><td colspan=\"2\">0.60%</td><td>0.60%</td><td>0.60%</td></tr><tr><td rowspan=\"5\">TK表达:</td><td colspan=\"2\">1.0060</td><td>1.0060</td><td rowspan=\"3\">1.0060</td></tr><tr><td rowspan=\"2\" colspan=\"2\">注塑周期（必填）</td><td>要求:</td><td>12</td><td rowspan=\"2\" colspan=\"2\">紫色半透明 Makrolon? Rx1805</td></tr><tr><td>实际:</td><td colspan=\"3\"></td></tr><tr><td rowspan=\"2\" colspan=\"2\">模具类型及型腔数:</td><td colspan=\"2\">大类: \\downarrow</td><td>成型类型: \\downarrow</td><td>型腔数: \\downarrow</td></tr><tr><td colspan=\"2\">单色</td><td>普通单色</td><td>1 X16</td></tr><tr><td colspan=\"2\">模具寿命:</td><td colspan=\"2\">200万（2年）</td><td>换款:</td><td>否</td></tr><tr><td rowspan=\"2\" colspan=\"2\">传图格式:</td><td colspan=\"2\">3D:</td><td colspan=\"2\">ste p</td></tr><tr><td colspan=\"2\">2D:</td><td colspan=\"2\">PDF</td></tr></table>",
+              "block_bbox": [2, 217, 1558, 2419],
+              "block_id": 2,
+              "block_order": null,
+              "group_id": 2,
+              "block_polygon_points": [
+                [2, 217],
+                [1558, 217],
+                [1558, 2419],
+                [2, 2419]
+              ]
+            },
+            {
+              "block_label": "text",
+              "block_content": "日期：2024-08-16",
+              "block_bbox": [2987, 81, 3459, 144],
+              "block_id": 3,
+              "block_order": 2,
+              "group_id": 3,
+              "block_polygon_points": [
+                [2987, 81],
+                [3459, 81],
+                [3459, 144],
+                [2987, 144]
+              ]
+            },
+            {
+              "block_label": "text",
+              "block_content": "审批日期：2024-08-16",
+              "block_bbox": [2870, 152, 3461, 217],
+              "block_id": 4,
+              "block_order": 3,
+              "group_id": 4,
+              "block_polygon_points": [
+                [2870, 152],
+                [3461, 152],
+                [3461, 217],
+                [2870, 217]
+              ]
+            },
+            {
+              "block_label": "doc_title",
+              "block_content": "模具规格书",
+              "block_bbox": [1626, 104, 2107, 206],
+              "block_id": 5,
+              "block_order": 4,
+              "group_id": 6,
+              "block_polygon_points": [
+                [1626, 104],
+                [2107, 104],
+                [2107, 206],
+                [1626, 206]
+              ]
+            },
+            {
+              "block_label": "table",
+              "block_content": "<table><tr><td colspan=\"7\">5.模具要求:</td></tr><tr><td rowspan=\"3\">模具类型</td><td>生产要求:</td><td colspan=\"2\">✓生产模</td><td colspan=\"2\">☐实验模</td><td>☐复制模</td></tr><tr><td>AB板要求:</td><td colspan=\"2\">☐A板原身</td><td colspan=\"2\">☐B板原身</td><td>✓AB板不原身</td></tr><tr><td>互换性要求:</td><td colspan=\"2\">✓胶位零件互换</td><td colspan=\"2\">其它:</td><td></td></tr><tr><td rowspan=\"3\">模胚</td><td>模胚尺寸单位:</td><td colspan=\"2\">公制</td><td colspan=\"2\">哥林柱规格:</td><td>不指定品牌</td></tr><tr><td>模胚品牌:</td><td colspan=\"2\">LKMEQV</td><td colspan=\"2\">螺蚊规格:</td><td>公制</td></tr><tr><td>配件规格:</td><td colspan=\"2\">HASCOEQV</td><td colspan=\"2\">吊令规格:</td><td>公制</td></tr><tr><td rowspan=\"7\">模胚材料</td><td>材料: \\downarrow</td><td colspan=\"2\">品牌: \\downarrow</td><td colspan=\"2\">硬度: \\downarrow</td><td>其它: \\downarrow</td></tr><tr><td>A板:</td><td colspan=\"2\">4Cr13H</td><td colspan=\"2\">预硬HRC30-35</td><td></td></tr><tr><td>B板:</td><td colspan=\"2\">4Cr13H</td><td colspan=\"2\">预硬HRC30-35</td><td></td></tr><tr><td>热流道框板:</td><td colspan=\"2\">4Cr13H</td><td colspan=\"2\">预硬HRC30-35</td><td></td></tr><tr><td>水口板:</td><td colspan=\"2\">4Cr13H</td><td colspan=\"2\">预硬HRC30-35</td><td></td></tr><tr><td>顶针板:</td><td colspan=\"2\">4Cr13H</td><td colspan=\"2\">预硬HRC30-35</td><td></td></tr><tr><td>顶针托板:</td><td colspan=\"2\">4Cr13H</td><td colspan=\"2\">预硬HRC30-35</td><td></td></tr><tr><td rowspan=\"9\">成型材料</td><td>材料: \\downarrow</td><td colspan=\"2\">品牌: \\downarrow</td><td colspan=\"2\">硬度: \\downarrow</td><td>热处理: \\downarrow</td></tr><tr><td>上模肉:</td><td colspan=\"2\">S TAVAX ESR</td><td>ASSAB</td><td>HRC50-52</td><td>淬火</td></tr><tr><td>下模肉:</td><td colspan=\"2\">S TAVAX ESR</td><td>ASSAB</td><td>HRC48-50</td><td>淬火</td></tr><tr><td>行位:</td><td colspan=\"2\">1.2083ESR</td><td>进口</td><td>HRC52-54</td><td>淬火</td></tr><tr><td>成型镶件:</td><td colspan=\"2\"></td><td colspan=\"2\"></td><td></td></tr><tr><td>斜顶:</td><td colspan=\"2\"></td><td colspan=\"2\"></td><td></td></tr><tr><td>其它:</td><td colspan=\"2\"></td><td colspan=\"2\"></td><td></td></tr><tr><td>铍铜:</td><td colspan=\"2\"></td><td colspan=\"2\"></td><td></td></tr><tr><td>合金铜:</td><td colspan=\"2\"></td><td colspan=\"2\"></td><td></td></tr></table>",
+              "block_bbox": [1614, 246, 3495, 2418],
+              "block_id": 6,
+              "block_order": null,
+              "group_id": 6,
+              "block_polygon_points": [
+                [1614, 246],
+                [3495, 246],
+                [3495, 2418],
+                [1614, 2418]
+              ]
+            }
+          ],
+          "layout_det_res": {
+            "boxes": [
+              {
+                "cls_id": 13,
+                "label": "header_image",
+                "score": 0.837666392326355,
+                "coordinate": [42, 1, 1569, 155],
+                "order": null,
+                "polygon_points": [
+                  [58.96548080444336, 13.00823974609375],
+                  [1568, 1],
+                  [1569.21533203125, 153.71978759765625],
+                  [60.1807861328125, 165.72802734375]
+                ]
+              },
+              {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.7612780332565308,
+                "coordinate": [2984, 9, 3328, 72],
+                "order": 1,
+                "polygon_points": [
+                  [2984, 9],
+                  [3328, 9],
+                  [3328, 72],
+                  [2984, 72]
+                ]
+              },
+              {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9540616273880005,
+                "coordinate": [2, 217, 1558, 2419],
+                "order": null,
+                "polygon_points": [
+                  [2, 217],
+                  [1558, 217],
+                  [1558, 2419],
+                  [2, 2419]
+                ]
+              },
+              {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8031997680664062,
+                "coordinate": [2987, 81, 3459, 144],
+                "order": 2,
+                "polygon_points": [
+                  [2987, 81],
+                  [3459, 81],
+                  [3459, 144],
+                  [2987, 144]
+                ]
+              },
+              {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.7941068410873413,
+                "coordinate": [2870, 152, 3461, 217],
+                "order": 3,
+                "polygon_points": [
+                  [2870, 152],
+                  [3461, 152],
+                  [3461, 217],
+                  [2870, 217]
+                ]
+              },
+              {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.7910383939743042,
+                "coordinate": [886, 308, 1527, 813],
+                "order": null,
+                "polygon_points": [
+                  [886, 308],
+                  [1527, 308],
+                  [1527, 813],
+                  [886, 813]
+                ]
+              },
+              {
+                "cls_id": 6,
+                "label": "doc_title",
+                "score": 0.3649245500564575,
+                "coordinate": [1626, 104, 2107, 206],
+                "order": 4,
+                "polygon_points": [
+                  [1626, 104],
+                  [2107, 104],
+                  [2107, 206],
+                  [1626, 206]
+                ]
+              },
+              {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9622051119804382,
+                "coordinate": [1614, 246, 3495, 2418],
+                "order": null,
+                "polygon_points": [
+                  [1614, 246],
+                  [3495, 246],
+                  [3495, 2418],
+                  [1614, 2418]
+                ]
+              }
+            ]
+          }
+        },
+        "markdown": {
+          "text": "版本: A\n\n\n<table border=1 style='margin: auto; word-wrap: break-word;'><tr><td colspan=\"2\">东江模号:</td><td colspan=\"2\">TM38022</td><td rowspan=\"7\" colspan=\"2\"></td></tr><tr><td colspan=\"2\">客户标准代码:</td><td colspan=\"4\">CC00022</td></tr><tr><td colspan=\"2\">制作部门:</td><td colspan=\"4\">医疗二部</td></tr><tr><td colspan=\"2\">模具等级:</td><td colspan=\"4\">A</td></tr><tr><td colspan=\"2\">模胚等级:</td><td colspan=\"4\">A</td></tr><tr><td colspan=\"2\">IP等级:</td><td colspan=\"4\">II</td></tr><tr><td colspan=\"2\">报价模具尺寸:</td><td colspan=\"4\">500 x 500 x 400</td></tr><tr><td colspan=\"2\">制定:</td><td colspan=\"2\">陈雪丽</td><td style='text-align: center; word-wrap: break-word;'>产品尺寸:</td><td style='text-align: center; word-wrap: break-word;'>24 x 12 x 12</td></tr><tr><td colspan=\"2\">项目工程师:</td><td colspan=\"2\">王立俊</td><td style='text-align: center; word-wrap: break-word;'>产品重量:</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td colspan=\"6\">1.产品要求:</td></tr><tr><td colspan=\"2\">产品名称:</td><td colspan=\"4\">无针接头外壳</td></tr><tr><td colspan=\"2\">产品编号:</td><td colspan=\"4\">WZJT-01-02</td></tr><tr><td rowspan=\"4\">试模胶料</td><td style='text-align: center; word-wrap: break-word;'>供方:</td><td colspan=\"2\">客供</td><td style='text-align: center; word-wrap: break-word;'>牌号</td><td style='text-align: center; word-wrap: break-word;'>PC 1805</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>缩水率:</td><td colspan=\"2\">X: 1.0060</td><td style='text-align: center; word-wrap: break-word;'>Y: 1.0060</td><td style='text-align: center; word-wrap: break-word;'>Z: 1.0060</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>百分比:</td><td colspan=\"2\">0.60%</td><td style='text-align: center; word-wrap: break-word;'>0.60%</td><td style='text-align: center; word-wrap: break-word;'>0.60%</td></tr><tr><td rowspan=\"5\">TK表达:</td><td colspan=\"2\">1.0060</td><td style='text-align: center; word-wrap: break-word;'>1.0060</td><td rowspan=\"3\">1.0060</td></tr><tr><td rowspan=\"2\" colspan=\"2\">注塑周期（必填）</td><td style='text-align: center; word-wrap: break-word;'>要求:</td><td style='text-align: center; word-wrap: break-word;'>12</td><td rowspan=\"2\" colspan=\"2\">紫色半透明 Makrolon? Rx1805</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>实际:</td><td colspan=\"3\"></td></tr><tr><td rowspan=\"2\" colspan=\"2\">模具类型及型腔数:</td><td colspan=\"2\">大类: \\downarrow</td><td style='text-align: center; word-wrap: break-word;'>成型类型: \\downarrow</td><td style='text-align: center; word-wrap: break-word;'>型腔数: \\downarrow</td></tr><tr><td colspan=\"2\">单色</td><td style='text-align: center; word-wrap: break-word;'>普通单色</td><td style='text-align: center; word-wrap: break-word;'>1 X16</td></tr><tr><td colspan=\"2\">模具寿命:</td><td colspan=\"2\">200万（2年）</td><td style='text-align: center; word-wrap: break-word;'>换款:</td><td style='text-align: center; word-wrap: break-word;'>否</td></tr><tr><td rowspan=\"2\" colspan=\"2\">传图格式:</td><td colspan=\"2\">3D:</td><td colspan=\"2\">ste p</td></tr><tr><td colspan=\"2\">2D:</td><td colspan=\"2\">PDF</td></tr></table>\n\n日期：2024-08-16\n\n审批日期：2024-08-16\n\n# 模具规格书\n\n\n<table border=1 style='margin: auto; word-wrap: break-word;'><tr><td colspan=\"7\">5.模具要求:</td></tr><tr><td rowspan=\"3\">模具类型</td><td style='text-align: center; word-wrap: break-word;'>生产要求:</td><td colspan=\"2\">✓生产模</td><td colspan=\"2\">☐实验模</td><td style='text-align: center; word-wrap: break-word;'>☐复制模</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>AB板要求:</td><td colspan=\"2\">☐A板原身</td><td colspan=\"2\">☐B板原身</td><td style='text-align: center; word-wrap: break-word;'>✓AB板不原身</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>互换性要求:</td><td colspan=\"2\">✓胶位零件互换</td><td colspan=\"2\">其它:</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td rowspan=\"3\">模胚</td><td style='text-align: center; word-wrap: break-word;'>模胚尺寸单位:</td><td colspan=\"2\">公制</td><td colspan=\"2\">哥林柱规格:</td><td style='text-align: center; word-wrap: break-word;'>不指定品牌</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>模胚品牌:</td><td colspan=\"2\">LKMEQV</td><td colspan=\"2\">螺蚊规格:</td><td style='text-align: center; word-wrap: break-word;'>公制</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>配件规格:</td><td colspan=\"2\">HASCOEQV</td><td colspan=\"2\">吊令规格:</td><td style='text-align: center; word-wrap: break-word;'>公制</td></tr><tr><td rowspan=\"7\">模胚材料</td><td style='text-align: center; word-wrap: break-word;'>材料: \\downarrow</td><td colspan=\"2\">品牌: \\downarrow</td><td colspan=\"2\">硬度: \\downarrow</td><td style='text-align: center; word-wrap: break-word;'>其它: \\downarrow</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>A板:</td><td colspan=\"2\">4Cr13H</td><td colspan=\"2\">预硬HRC30-35</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>B板:</td><td colspan=\"2\">4Cr13H</td><td colspan=\"2\">预硬HRC30-35</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>热流道框板:</td><td colspan=\"2\">4Cr13H</td><td colspan=\"2\">预硬HRC30-35</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>水口板:</td><td colspan=\"2\">4Cr13H</td><td colspan=\"2\">预硬HRC30-35</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>顶针板:</td><td colspan=\"2\">4Cr13H</td><td colspan=\"2\">预硬HRC30-35</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>顶针托板:</td><td colspan=\"2\">4Cr13H</td><td colspan=\"2\">预硬HRC30-35</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td rowspan=\"9\">成型材料</td><td style='text-align: center; word-wrap: break-word;'>材料: \\downarrow</td><td colspan=\"2\">品牌: \\downarrow</td><td colspan=\"2\">硬度: \\downarrow</td><td style='text-align: center; word-wrap: break-word;'>热处理: \\downarrow</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>上模肉:</td><td colspan=\"2\">S TAVAX ESR</td><td style='text-align: center; word-wrap: break-word;'>ASSAB</td><td style='text-align: center; word-wrap: break-word;'>HRC50-52</td><td style='text-align: center; word-wrap: break-word;'>淬火</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>下模肉:</td><td colspan=\"2\">S TAVAX ESR</td><td style='text-align: center; word-wrap: break-word;'>ASSAB</td><td style='text-align: center; word-wrap: break-word;'>HRC48-50</td><td style='text-align: center; word-wrap: break-word;'>淬火</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>行位:</td><td colspan=\"2\">1.2083ESR</td><td style='text-align: center; word-wrap: break-word;'>进口</td><td style='text-align: center; word-wrap: break-word;'>HRC52-54</td><td style='text-align: center; word-wrap: break-word;'>淬火</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>成型镶件:</td><td colspan=\"2\"></td><td colspan=\"2\"></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>斜顶:</td><td colspan=\"2\"></td><td colspan=\"2\"></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>其它:</td><td colspan=\"2\"></td><td colspan=\"2\"></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>铍铜:</td><td colspan=\"2\"></td><td colspan=\"2\"></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>合金铜:</td><td colspan=\"2\"></td><td colspan=\"2\"></td><td style='text-align: center; word-wrap: break-word;'></td></tr></table>",
+          "images": {
+            "imgs/img_in_header_image_box_42_1_1569_155.jpg": "https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-15//413c1204-064f-4676-b9f0-d3b756dbd696/markdown_0/imgs/img_in_header_image_box_42_1_1569_155.jpg?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2026-04-13T09%3A48%3A47Z%2F-1%2F%2Fd609667a989230c4b1785c7895c65e05faa631693260111284f309fe13fea4a1",
+            "imgs/img_in_image_box_886_308_1527_813.jpg": "https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-15//413c1204-064f-4676-b9f0-d3b756dbd696/markdown_0/imgs/img_in_image_box_886_308_1527_813.jpg?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2026-04-13T09%3A48%3A48Z%2F-1%2F%2Ff6b3a6bd4d1376c160d9e9ee6749d5b8daea7cff201ac16a421e04f4db094d65"
+          }
+        },
+        "outputImages": {
+          "layout_det_res": "https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-15//413c1204-064f-4676-b9f0-d3b756dbd696/layout_det_res_0.jpg?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2026-04-13T09%3A48%3A49Z%2F-1%2F%2F4589ce1a7c2b282436a9ea78bd731febf7f7ac8859800706167552e2160e4a4a"
+        },
+        "inputImage": "https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-15//413c1204-064f-4676-b9f0-d3b756dbd696/input_img_0.jpg?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2026-04-13T09%3A48%3A49Z%2F-1%2F%2F0c0e9aa50eb631baf1d08e5c4bbd6afc598e13e98ee32fb5cda17c89a3e5d6eb"
+      }
+    ],
+    "preprocessedImages": [
+      "https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-15//413c1204-064f-4676-b9f0-d3b756dbd696/preprocessed_img_0.jpg?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2026-04-13T09%3A48%3A50Z%2F-1%2F%2Ff75931fbc453167a4de7d71e0d7e9db54672ca961707754c5c2ae672ad941dd7"
+    ],
+    "dataInfo": {
+      "type": "pdf",
+      "numPages": 1,
+      "pages": [
+        {
+          "width": 3496,
+          "height": 2420
+        }
+      ]
+    }
+  }
+}
+d
