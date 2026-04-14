@@ -19,8 +19,8 @@ const moldFields = [
   },
   {
     field: "moldBaseLevel",
-    label: "模柸等级",
-    alias: ["模柸等级"],
+    label: "模胚等级",
+    alias: ["模胚等级"],
     type: "string",
   },
   {
@@ -32,7 +32,7 @@ const moldFields = [
   {
     field: "quoteMoldSize",
     label: "报价模具尺寸",
-    alias: ["报价模具尺寸"],
+    alias: ["报价模具尺寸", "报价产品尺寸", "报价尺寸"],
     type: "string",
   },
   {
@@ -44,7 +44,7 @@ const moldFields = [
   {
     field: "productWeight",
     label: "产品重量",
-    alias: ["产品重量", "模具重量"],
+    alias: ["产品重量", "模具重量", "重量"],
     type: "string",
   },
 ];
