@@ -2,7 +2,8 @@ __pycache__/
 *.py[cod]
 *$py.class
 
-.env
+.env.local
+.env.secret
 .venv/
 venv/
 env/
@@ -12,4 +13,3 @@ env/
 .ruff_cache/
 
 *.log
-

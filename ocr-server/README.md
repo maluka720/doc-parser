@@ -2,6 +2,16 @@
 
 这是 `ocr-server` 目录下的模块化 Python OCR 服务实现。它对外提供 HTTP 接口给 Web 端调用，内部复用你给出的 PaddleOCR 同步解析示例能力，并将结果整理成更适合前端和后续 LLM 链路消费的结构。
 
+ocr-server 负责“把文档看清楚”：
+
+- 识别 PDF/图片里的文字
+- 识别标题、段落、表格、图片这些版面结构
+- 输出原始文本、Markdown、表格 HTML、标准化后的文档结构
+
+它本质上解决的是“文档里写了什么、排版是什么样”。
+
+paddleOCR 文档: https://aistudio.baidu.com/paddleocr
+
 ## 功能概览
 
 - 支持 `PDF` 和常见图片格式上传
@@ -84,11 +94,28 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 
-复制环境变量文件并填写 PaddleOCR Token：
+环境变量建议分两层使用：
+
+- `.env`
+  提交到仓库，放安全默认值
+- `.env.local`
+  只保留在本地，放真实 token / key
+
+首次使用时可以先复制一份本地私有配置：
 
 ```bash
-copy .env.example .env
+copy .env .env.local
 ```
+
+然后只在 `.env.local` 里填写真实 `PADDLE_OCR_API_TOKEN`。
+
+服务启动时会按这个优先级读取配置：
+
+1. 系统环境变量
+2. `.env.local`
+3. `.env`
+
+`.env.example` 只作为字段模板参考，不参与运行时加载。
 
 启动服务：
 
@@ -300,6 +327,7 @@ const data = await response.json();
    - 面向 LLM 的 `llmView`
 
 当前 `docTypeHint` 已内置的轻量规则：
+
 - 标题或正文包含“模具规格书”/“模具规格说明书” -> `mold_specification`
 - 包含 `BOM` -> `bom`
 - 包含“报价单”/`quotation` -> `quotation`

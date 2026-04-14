@@ -32,7 +32,8 @@ def _parse_bool(raw_value: str | None, default: bool) -> bool:
     return raw_value.strip().lower() in {'1', 'true', 'yes', 'on'}
 
 
-_load_env_file(BASE_DIR / '.env')
+_load_env_file(BASE_DIR / ".env.local")
+_load_env_file(BASE_DIR / ".env")
 
 
 @dataclass(frozen=True)
